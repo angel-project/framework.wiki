@@ -258,9 +258,119 @@ public static function email(string $email){
 ```
 
 ***   
+## str::html(string $in_p)  Input a string and tranfomr it to html format  
+
+***
+open file str.php in folder ./str  
+```php  
+public static function html(string $in_p) {
+      $pro=htmlspecialchars($in_p);
+      $pro=preg_replace("/(\\r)+(\\n)+/","<br>",$pro);
+      $pro=preg_replace("/(<br>){2,}/","<br><br>",$pro);
+      $pro=str_replace(" ","&nbsp;",$pro);
+      return preg_replace("/(&nbsp;){2,}/","&nbsp;&nbsp;",$pro);
+    }
+```  
+**Description**: Function will check specific characters and change them to html characters to change the strng to html format. Then the function will return the html format string.  
+
+***
+## str::utf8(string $in_p)  change the input string to html format and return the new string  
+
+***
+open file str.php in folder ./str  
+```php 
+public static function utf8(string $in_p) {
+      $value = str_replace("<br>","\n",$in_p);
+      return str_replace("&nbsp;"," ",$in_p);
+    }
+```  
+***
+
+## str::cut(string $in_p, $limit)  cut the given string and return the new string containing the first $limit characters  
+
+***
+open file str.php in folder ./str  
+```php 
+public static function cut(string $in_p,$limit) {
+      return mb_substr($in_p,0,$limit,'UTF-8');
+    }
+```  
+***  
+## str::lower($input)  Change all strings in input to lower case  
+
+open file str.php in folder ./str  
+```php  
+public static function lower($input) {
+      if(is::ary($input)){
+        return ary::map($input,function($key,$value){
+          return strtolower($value);
+        });
+      }else{
+        return strtolower($input);
+      }
+    }
+```  
+**Summary**: Function accepts a string and returns that string in lower case or accepts an array of strings and returns that array of strings in lower case.  
+
+***
+## str::upper($input)  Change all strings in input to lower case  
+
+open file str.php in folder ./str  
+```php  
+public static function upper($input) {
+      if(is::ary($input)){
+        return ary::map($input,function($key,$value){
+          return strtoupper($value);
+        });
+      }else{
+        return strtoupper($input);
+      }
+    }
+```  
+**Summary**: Function accepts a string and returns that string in upper letters or accepts an array of strings and returns that array of strings in lower letters.  
+
+***
+## str::random($limit=10)    return a $limit length randomly made string  
+
+***
+open file str.php in folder ./str  
+```php  
+public static function random($limit=10) {
+      $characters = 'ABCDEFGHIJKLMNOPQRSTUVWXYMZabcdefghijklmnopqrstuvwxyz';
+      $string='';
+      $max=strlen($characters)-1;
+      for($i=0;$i<$limit;$i++){
+        $string.=$characters[mt_rand(0,$max)];
+      }
+      return $string;
+    }
+```  
+**Summary**: Function accepts a given length to make a string and returns a randomly made string.  
+**Description**: Function will randomly choose $limit numbers(The default value of limit is 10) from capital letters A-Z and lower case a-z. Then function returns string that has a length of $limit.  
+
+***
+## str::unix_dir(string $path)  Change a unix path to a windows path  
+
+***
+open file str.php in folder ./str  
+```php  
+public static function unix_dir(string $path){
+      $path = str_replace( '\\', '/', $path );
+      $path = preg_replace( '|(?<=.)/+|', '/', $path );
+      if ( ':' === substr( $path, 1, 1 ) ) {
+          $path = ucfirst( $path );
+      }
+      return $path;
+    }
+```  
+**Summary**:  Function accepts a unix path and returns an equavalent windows path.  
+**Description**: Function seeks for specific characters in unix path and replace them with equavalent characters in windows path. Then returns the modified path.  
+
+***
 
 
 
 
 
-  
+
+   
