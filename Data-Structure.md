@@ -21,7 +21,6 @@ Open file ary.php in folder ./ary <br/>
 
 ## ary::filter(array $array, $method)  Get elements that satisfy a given method from a given array.
 
-***
 Open file ary.php in folder ./build 
 ```php
 public static function filter(array $array, $method) {
@@ -69,8 +68,7 @@ public static function last(array $array) {
 
 ***
 ## ary::flat(array $array)  Put all values in subarrays and values in the given array into one array.
-
-***  
+ 
 Open ary.php in folder ./ary  
 ```php
 public static function flat(array $array) {
@@ -92,7 +90,6 @@ public static function flat(array $array) {
 ***  
 ## is::mobile()   Check the user's agent is a computer or a mobile phone.  
 
-***
 open file is.php in folder ./is  
 ```php  
 public static function mobile() {
@@ -106,7 +103,6 @@ public static function mobile() {
 
 ## is::empty($in_p=null) Check if anything is empty  
 
-***
 
 open is.php in folder ./is  
 ```php
@@ -178,7 +174,6 @@ public static function float($input) {
 ***
 ## regex($input) check if the input matches a regular expression  
 
-***
 
 opens is.php in folder ./is  
 ```php  
@@ -192,7 +187,6 @@ public static function regex($input) {
 ***
 ## is::in($part, $full)  Check if $part is a part of $full  
 
-***
 open file is.php in folder ./is  
 ```php
 public static function in($part,$full) {
@@ -260,7 +254,6 @@ public static function email(string $email){
 ***   
 ## str::html(string $in_p)  Input a string and tranfomr it to html format  
 
-***
 open file str.php in folder ./str  
 ```php  
 public static function html(string $in_p) {
@@ -276,7 +269,6 @@ public static function html(string $in_p) {
 ***
 ## str::utf8(string $in_p)  change the input string to html format and return the new string  
 
-***
 open file str.php in folder ./str  
 ```php 
 public static function utf8(string $in_p) {
@@ -288,7 +280,6 @@ public static function utf8(string $in_p) {
 
 ## str::cut(string $in_p, $limit)  cut the given string and return the new string containing the first $limit characters  
 
-***
 open file str.php in folder ./str  
 ```php 
 public static function cut(string $in_p,$limit) {
@@ -312,7 +303,8 @@ public static function lower($input) {
 ```  
 **Summary**: Function accepts a string and returns that string in lower case or accepts an array of strings and returns that array of strings in lower case.  
 
-***
+***  
+
 ## str::upper($input)  Change all strings in input to lower case  
 
 open file str.php in folder ./str  
@@ -332,7 +324,6 @@ public static function upper($input) {
 ***
 ## str::random($limit=10)    return a $limit length randomly made string  
 
-***
 open file str.php in folder ./str  
 ```php  
 public static function random($limit=10) {
@@ -351,7 +342,6 @@ public static function random($limit=10) {
 ***
 ## str::unix_dir(string $path)  Change a unix path to a windows path  
 
-***
 open file str.php in folder ./str  
 ```php  
 public static function unix_dir(string $path){
