@@ -18,13 +18,14 @@ public static function post($pattern, $method)
 - #### Synopsis:
     build::post($pattern, $method)
 - #### Description:
-    Define a post rule:
+    - Define a post rule:
 
-    build::post('pattern/[a]/[b]',function($a,$b){
+    - ```
+      build::post('pattern/[a]/[b]',function($a,$b){
       //your code here
-    });
-
-    returns: null
+      });
+      ```
+    - returns: null
 # build::get
 ```
 public static function get($pattern, $method)
@@ -45,10 +46,11 @@ public static function get($pattern, $method)
 - #### Synopsis:
     build::get($pattern, $method)
 - #### Description:
-    Define a get rule:
+    - Define a get rule:
 
-    build::get('pattern/[a]/[b]',function($a,$b){
+    - ```
+      build::get('pattern/[a]/[b]',function($a,$b){
       //your code here
-    });
-
-    returns: null
+      });
+      ```
+    - returns: null
