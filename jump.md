@@ -1,5 +1,5 @@
 # jump::back
-```
+```PHP
 public static function back($back=-1)
 {
     if($back<0)
@@ -19,7 +19,7 @@ public static function back($back=-1)
 - #### Description:
     - redirect to history visits (input data saved)
 
-    - ```
+    - ```PHP
       jump::back(-n);  // -n is a negative integer
       ```
     - change to the n-th last history page
