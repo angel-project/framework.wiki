@@ -12,12 +12,6 @@
     - change to the n-th last history page
     - takes negative parameters, otherwise sends an error message
 # jump::to
-```
-public static function to($url)
-{
-    header('Location:'.$url);
-}
-```
 - #### Name:
     to - jump to a new page with specified url
 - #### Synopsis:
@@ -30,12 +24,6 @@ public static function to($url)
       ```
     - change to google.com
 # jump::refresh
-```
-public static function refresh()
-{
-    header("Refresh:0");
-}
-```
 - #### Name:
     refresh - refresh the current page
 - #### Synopsis:
