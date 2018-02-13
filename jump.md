@@ -1,17 +1,4 @@
 # jump::back
-```PHP
-public static function back($back=-1)
-{
-    if($back<0)
-    {
-        echo "<script>history.go(".$back.");</script>";
-    }
-    else
-    {
-        system::add_error('jump::back()','not_negative','only accepts negative input');
-    }
-}
-```
 - #### Name:
     back - jump back to a previous page
 - #### Synopsis:
