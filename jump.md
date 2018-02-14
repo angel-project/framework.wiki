@@ -1,37 +1,31 @@
-# jump::back
 - #### Name:
-    back - jump back to a previous page
+    - back - jump back to a previous page
+    - to - jump to a new page with specified url
+    - refresh - refresh the current page
 - #### Synopsis:
-    jump::back($negative_number)
+    - jump::back($negative_number)
+    - jump::to($url)
+    - jump::refresh()
 - #### Description:
-    - redirect to history visits (input data saved)
+    - back:
+        - redirect to history visits (input data saved)
 
-    - ```PHP
-      jump::back(-n);  // -n is a negative integer
-      ```
-    - change to the n-th last history page
-    - takes negative parameters, otherwise sends an error message
-# jump::to
-- #### Name:
-    to - jump to a new page with specified url
-- #### Synopsis:
-    jump::to($url)
-- #### Description:
-    - redirect to an url
+        - ```PHP
+          jump::back(-n);  // -n is a negative integer
+          ```
+        - change to the n-th last history page
+        - takes negative parameters, otherwise sends an error message
+    - to:
+        - redirect to an url
 
-    - ```
-      jump::to('https://www.google.com');
-      ```
-    - change to google.com
-# jump::refresh
-- #### Name:
-    refresh - refresh the current page
-- #### Synopsis:
-    jump::refresh()
-- #### Description:
-    - refresh the current page
+        - ```PHP
+          jump::to('https://www.google.com');
+          ```
+        - change to google.com
+    - refresh:
+        - refresh the current page
 
-    - ```
-      jump::refresh();
-      ```
-    - takes no parameter
+        - ```PHP
+          jump::refresh();
+          ```
+        - takes no parameter
