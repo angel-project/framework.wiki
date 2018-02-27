@@ -1,0 +1,80 @@
+# file::upload
+- #### Name:
+    upload - store a file
+- #### Synopsis:
+    file::upload($_FILES['name'], $name)
+- #### Description:
+    - upload a file with given name
+
+    - ```PHP
+      file::upload($file['name'], $name);
+      ```
+    - return true if success, false otherwise
+# file::read
+- #### Name:
+    read - read a file
+- #### Synopsis:
+    file::read($local_path)
+- #### Description:
+    - read a file from the specified local path
+
+    - ```PHP
+      file::read($path);
+      ```
+# file::write
+- #### Name:
+    write - write a file
+- #### Synopsis:
+    file::write([$path => $value])
+- #### Description:
+    - write the file from the specified series of paths
+
+    - ```PHP
+      file::write([
+      //your path-value pairs
+      ]);
+      ```
+# file::download
+- #### Name:
+    download - download a file from specified path with the name
+- #### Synopsis:
+    file::download($path, $name, $download_rate)
+- #### Description:
+    - download_rate is optional and in kb/s, default value is 20 kb/s
+
+    - ```PHP
+      file::download($path, $name, 30);
+      ```
+# file::delete
+- #### Name:
+    delete - delete a file
+- #### Synopsis:
+    file::delete($path)
+- #### Description:
+    - delete a file from the specified path
+
+    - ```PHP
+      file::delete($local_path);
+      ```
+# file::zip
+- #### Name:
+    zip - zip a series of files
+- #### Synopsis:
+    file::zip($destination_path, $path_of_initial_files)
+- #### Description:
+    - ```PHP
+      file::zip($local_path,[
+          $path_of_file_1,
+          $path_of_file_2,
+          $path_of_file_3
+      ]);
+      ```
+# file::unzip
+- #### Name:
+    unzip - unzip a file
+- #### Synopsis:
+    file::unzip($file, $path)
+- #### Description:
+    - ```PHP
+      file::unzip($zip_path,$extract_to_path);
+      ```
