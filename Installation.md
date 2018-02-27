@@ -1,4 +1,4 @@
-Server Requirement
+Server Requirements
 -------------
 - PHP >= 7.2
 - MySQL or MariaDB
