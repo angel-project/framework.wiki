@@ -9,7 +9,10 @@
         - Define a post rule:
 
         - ```PHP
-          curl::post('http://www.google.com',[data]);
+          curl::post('http://www.google.com',[
+              'data_a' => 'a',
+              'data_b' => 'b'
+          ]);
           ```
         - returns: string
     - curl::get
