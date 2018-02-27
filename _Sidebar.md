@@ -1,2 +1,3 @@
 # Getting Started
+[[Home]]
 [[Installation]]
