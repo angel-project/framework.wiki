@@ -1,1 +1,1 @@
-Welcome to the framework wiki!
+**Angel** is a lean PHP framework that focuses on **rapid prototyping** for web applications. 
