@@ -37,7 +37,7 @@ Open ary.php in folder ./ary
     ary::map(your_array, your_method)  
 
 ```php
-ary::merge([1,2,3],[4,5,6]);
+ary::merge([[1,2,3],[4,5,6]]);
 //returns [1,2,3,4,5,6]
 ```
 ##  ary::size(array $array) Get the size of the array  
