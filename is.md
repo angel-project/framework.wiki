@@ -101,5 +101,5 @@ is::dir(string $dir)
 open file is.php in folder ./is  
 ```php 
 is::email(string $email)
-//true if an email address is contained in $email
+//return the email address if true and return false if there's no valid email address.
 ```
