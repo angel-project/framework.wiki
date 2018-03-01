@@ -84,7 +84,7 @@ is::in($part,$full);
 open file is.php in folder ./is  
 ```php 
 is::url(string $url)
-//true if any url is contained in $url
+//return the url if true and false if there's no valid url.
 ```
 
 ***
