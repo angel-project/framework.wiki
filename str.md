@@ -43,7 +43,7 @@ open file str.php in folder ./str
     str::upper(your_string_or_your_array)  
 ```php  
 str::upper('Hello WorlD'); //returns 'HELLO WORLD'  
-str::lower(['h','com']); //returns ['H','COM']
+str::upper(['h','com']); //returns ['H','COM']
 ```  
 - **Summary**: Function accepts a string and returns that string in upper letters or accepts an array of strings and returns that array of strings in lower letters.  
 ***
