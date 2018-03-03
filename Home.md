@@ -2,7 +2,15 @@
 
 Welcome to **Angel**! A lean PHP framework that focuses on **rapid prototyping** for web applications. Before you start, there are a few things we would like to say. 
 
-Pick the ri
+What is prototyping
 ---------------
-There are dozens of open-source PHP framework on GitHub. Once you bu
-- If you are new to PHP or even coding, Angel is the right framework for you. It is easy 
+Prototyping is to make things in a fast
+
+What is rapid
+---------------
+For developers, **less time** means rapid:
+- Easy: less leaning time
+- Flat: concentrated workspace, build(router) and view
+- Simple: work out of the box, not build requirements
+- Powerful: write less, do more
+- Automatic: autoload everything, all methods work like native function
