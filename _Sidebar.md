@@ -1,5 +1,5 @@
 # Getting Started
 - [[Home]]  
 - [[Installation]]
-- [[build::]]
+- [[Directory Structure]]
 # Data Structure
