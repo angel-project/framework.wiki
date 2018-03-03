@@ -5,7 +5,7 @@ Welcome to **Angel**! A lean PHP framework that focuses on **rapid prototyping**
 What is prototyping
 ---------------
 Prototyping is fast building, small projects. We build Angel **not** for large long-lasting projects. We build **Angel** for:
-- Web Development Education
+- I.T. Education
 - Small long-lasting projects
 - Concept/Demo building
 - ...
