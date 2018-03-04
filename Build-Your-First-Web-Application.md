@@ -1,4 +1,4 @@
-The most basic component for a web application is the **router**. 
+The most basic component for a web application is the **router**.   
 A **router** senses web requests and run script accordingly. Now, let's create your first page using **build::get()** routing module. Create a PHP file name hello_world.php, under folder /build.
 ```php
 build::get("angel/[input]", function($input){
