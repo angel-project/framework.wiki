@@ -2,7 +2,7 @@
 - #### Name:
     html - Input a string and tranfomr it to html format  
 - #### Synopsis:  
-    str::html(your_string)  
+    str::html($your_string)  
 - #### Description:
     - Function will check specific characters and change them to html characters to change the strng to html format. Then the function will return the html format string 
     - ```php  
@@ -12,7 +12,7 @@
 - #### Name:
     utf8 - change the input string to html format and return the new string 
 - #### Synopsis:  
-    str::utf8(your_html_string)  
+    str::utf8($your_html_string)  
 - #### Description:
     ```php 
     str::utf8('hello&nbsp;world'); //returns 'hello world'
@@ -21,7 +21,7 @@
 - #### Name:
     cut - cut the given string and return the new string containing the first $limit characters  
 - #### Synopsis:  
-    str::cut(your_string,your_length)  
+    str::cut($your_string,your_length)  
 - #### Description:
     - ```php 
       str::cut('hello world',7); //returns 'hello w'
@@ -30,7 +30,7 @@
 - #### Name:
     lower - Change all strings in input to lower case
 - #### Synopsis:  
-    str::lower(your_string_or_your_array)  
+    str::lower($your_string_or_your_array)  
 - #### Description:
     - Function accepts a string and returns that string in lower case or accepts an array of strings and returns that array of strings in lower case
     - ```php  
@@ -41,7 +41,7 @@
 - #### Name:
     upper - Change all strings in input to lower case  
 - #### Synopsis:  
-    str::upper(your_string_or_your_array)  
+    str::upper($your_string_or_your_array)  
 - #### Description:
     - Function accepts a string and returns that string in upper letters or accepts an array of strings and returns that array of strings in lower letters
     - ```php  
@@ -52,7 +52,7 @@
 - #### Name:
     random - return a $limit length randomly made string
 - #### Synopsis:
-    str::random(your_length)
+    str::random($your_length)
 - #### Description:
     - Function accepts a given length to make a string and returns a randomly made string
     - Function will randomly choose $limit numbers(The default value of limit is 10) from capital letters A-Z and lower case a-z. Then function returns string that has a length of $limit
@@ -63,7 +63,7 @@
 - #### Name: 
     unix_dir - Change a windows path to a unix path
 - #### Synopsis:
-    str::unix_dir(your_path)
+    str::unix_dir($your_path)
 - #### Description:
     - Function accepts a windows path and returns an equivalent unix path
     - Function seeks for specific characters in windows path and replace them with equavalent characters in unix path. Then returns the modified path 
@@ -75,7 +75,7 @@
 - #### Name:
     windows_dir - Change a unix path to a windows path
 - #### Synopsis:
-    str::windows_dir(your_path)
+    str::windows_dir($your_path)
 - #### Description:
     - Function accepts a unix path and returns an equivalent windows path
     - Function seeks for specific characters in windows path and replace them with equavalent characters in unix path. Then returns the modified path
