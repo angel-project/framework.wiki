@@ -7,6 +7,7 @@
 # Data Structure
 - [[ary]]
 - [[is]]
+- [[str]]
 # Networking
 - [[curl]]
 - [[user]]
