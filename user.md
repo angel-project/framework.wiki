@@ -1,13 +1,13 @@
 - #### Name:
-    - uri - get the user uri
-    - url - get the user url
-    - ip - get the user ip
-    - port - get the user port
-    - agent - get the user agent
-    - post - get the user post call
-    - get - get the user get call
-    - file - get the user file
-    - dir - get the user dir
+    - uri - get user's request uri
+    - url - get user's request url
+    - ip - get user's ip
+    - port - get user's port
+    - agent - get user's agent
+    - post - get user's POST data
+    - get - get user's GET data
+    - file - get user's FILES upload
+    - dir - get directory of your Angel application
 - #### Synopsis:
     - user::uri()
     - user::url()
