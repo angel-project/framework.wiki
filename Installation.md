@@ -27,7 +27,7 @@ Then, add the following line and restart server.
 
 PHP Extension Requirements
 ---------------
-Usually, when you install **PHP 7.2** or higher, the following packages will come with it. But in case if there are missing packages, here is a list of extensions **Angel** is using
+Usually, when you install **PHP 7.2** or higher, the following packages will come with it. In case there are missing packages, here is a list of extensions **Angel** is using
 - JSON PHP Extension
 - GD PHP Extension
 - MySQLi PHP Extension
