@@ -1,12 +1,12 @@
 - #### Name:
-    - post - call a http post rule
-    - get - call a http get rule
+    - post - remotely request a server using **POST** request
+    - get - remotely request a server using **GET** request
 - #### Synopsis:
     - curl::post($url, $data)
     - curl::get($url)
 - #### Description:
     - curl::post
-        - Define a post rule:
+        - Define a post request:
 
         - ```PHP
           curl::post('http://www.google.com',[
@@ -16,7 +16,7 @@
           ```
         - returns: string
     - curl::get
-        - Define a get rule:
+        - Define a get request:
 
         - ```PHP
           curl::get('http://www.google.com');
