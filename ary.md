@@ -49,7 +49,7 @@
         - Get the last element of an array:
 
         - ```PHP
-          ary::last([1,2,3]);
+          ary::last([1, 2, 3]);
           ```
         - returns: the last element
     - ary::flat
@@ -58,4 +58,4 @@
         - ```PHP
           ary::flat([[1,2,3],[4,5,[6,7],8]]);
           ```
-        - returns: [1,2,3,4,5,6,7,8]
+        - returns: [1, 2, 3, 4, 5, 6, 7, 8]
