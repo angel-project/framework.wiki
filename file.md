@@ -28,7 +28,7 @@
 - #### Synopsis:
     file::write([$path => $value])
 - #### Description:
-    - write the file from the specified series of paths
+    - write in to files from the specified series of paths
 
     - ```PHP
       file::write([
