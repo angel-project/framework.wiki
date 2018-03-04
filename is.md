@@ -106,5 +106,5 @@
 - #### Description:
     - ```php
       is::email($email);
-      //return the email address if true and return false if there's no valid email address.
+      //if true, return the email, otherwise return false
       ```
