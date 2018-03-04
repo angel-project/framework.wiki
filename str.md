@@ -4,7 +4,7 @@
 - #### Synopsis:  
     str::html(your_string)  
 - #### Description:
-    Function will check specific characters and change them to html characters to change the strng to html format. Then the function will return the html format string 
+    - Function will check specific characters and change them to html characters to change the strng to html format. Then the function will return the html format string 
     - ```php  
       str::html('hello world'); //returns 'hello&nbsp;world'
       ```  
