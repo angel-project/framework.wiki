@@ -1,18 +1,18 @@
 - #### Name:
-    - map - map through an array
-    - filter - filter through an array
-    - merge - merge two arrays
-    - size - get array size
-    - last - get the last element of an array
-    - flat - flatten a multidimensional array to singel-dimension
+    - **map** - map through an array
+    - **filter** - filter through an array
+    - **merge** - merge two arrays
+    - **size** - get array size
+    - **last** - get the last element of an array
+    - **flat** - flatten a multidimensional array to singel-dimension
 
 - #### Synopsis:
-    - ary::map($array, function($key,$value));
-    - ary::filter($array, function($key,$value));
-    - ary::merge($array_1, $array_2);
-    - ary::size($array);
-    - ary::last($array);
-    - ary::flat($array);
+    - **ary**::map($array, function($key,$value));
+    - **ary**::filter($array, function($key,$value));
+    - **ary**::merge($array_1, $array_2);
+    - **ary**::size($array);
+    - **ary**::last($array);
+    - **ary**::flat($array);
 - #### Description:
     - curl::post
         - Define a post rule:
