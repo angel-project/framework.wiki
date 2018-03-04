@@ -26,9 +26,9 @@
     - ary::filter
         - Filter through an array:
         - ```PHP
-        ary::filter(input_array, function($key,$value){
-          return $value>3;
-        });
+           ary::filter(input_array, function($key,$value){
+             return $value>3;
+           });
           ```
         - returns: an array with only items larger than 3
     - curl::post
