@@ -1,9 +1,9 @@
 - #### Name:
-    - alert - a JavaScript alert method
+    - **alert** - a JavaScript alert method
 - #### Synopsis:
-    - js::alert('message')
+    - **js**::alert('message')
 - #### Description:
-    - echos js code
+    - echos JavaScript alert
     - ```PHP
       js::alert('your alert msg');
       ```
