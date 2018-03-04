@@ -8,4 +8,18 @@ Workspaces
 
 Angel Core
 -----------
-**Angel Core** is a separate package from **framework** that contains all Angel methods. 
+**Angel Core** is a separate package from **framework** that contains all Angel methods and their correspondent test file **test.php**. 
+- ary
+- build
+- curl
+- file
+- img
+- is
+- js
+- jump
+- run
+- sql
+- str
+- system
+- user
+- view
