@@ -1,13 +1,13 @@
 - #### Name:
-    - back - jump back to a previous page
-    - to - jump to a new page with specified url
-    - refresh - refresh the current page
+    - **back** - jump back to a previous page
+    - **to** - jump to a new page with specified url
+    - **refresh** - refresh the current page
 - #### Synopsis:
-    - jump::back($negative_number)
-    - jump::to($url)
-    - jump::refresh()
+    - **jump**::back($negative_number)
+    - **jump**::to($url)
+    - **jump**::refresh()
 - #### Description:
-    - back:
+    - **back**:
         - redirect to history visits (input data saved)
 
         - ```PHP
@@ -15,14 +15,14 @@
           ```
         - change to the n-th last history page
         - takes negative parameters, otherwise sends an error message
-    - to:
+    - **to**:
         - redirect to an url
 
         - ```PHP
           jump::to('https://www.google.com');
           ```
         - change to google.com
-    - refresh:
+    - **refresh**:
         - refresh the current page
 
         - ```PHP
