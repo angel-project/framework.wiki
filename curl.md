@@ -1,9 +1,9 @@
 - #### Name:
-    - post - remotely request a server using **POST** request
-    - get - remotely request a server using **GET** request
+    - **post** - remotely request a server using **POST** request
+    - **get** - remotely request a server using **GET** request
 - #### Synopsis:
-    - curl::post($url, $data)
-    - curl::get($url)
+    - **curl**::post($url, $data)
+    - **curl**::get($url)
 - #### Description:
     - curl::post
         - Define a post request:
