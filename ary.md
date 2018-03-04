@@ -20,16 +20,17 @@
         - ```PHP
            ary::map($input_array, function($key,$value){
                return $value*3;
-           }); //returns an array with every item multiplied by 3
+           });
           ```
-        - returns: string
-    - curl::get
-        - Define a get rule:
-
+        - returns: an array with every item multiplied by 3
+    - ary::filter
+        - Filter through an array:
         - ```PHP
-          curl::get('http://www.google.com');
+        ary::filter(input_array, function($key,$value){
+          return $value>3;
+        });
           ```
-        - returns: string
+        - returns: an array with only items larger than 3
     - curl::post
         - Define a post rule:
 
