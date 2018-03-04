@@ -21,7 +21,7 @@
 - #### Name:
     cut - cut the given string and return the new string containing the first $limit characters  
 - #### Synopsis:  
-    str::cut($your_string,your_length)  
+    str::cut($your_string, $your_length)  
 - #### Description:
     - ```php 
       str::cut('hello world',7); //returns 'hello w'
