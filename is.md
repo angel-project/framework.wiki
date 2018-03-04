@@ -77,7 +77,7 @@
       is::in($part,$full);//true if $part is a part of $full
       ```
     - accept two parameters and return true if the first parameter is a part of the second parameter
-    - If $full is an array, function will loops over $full and check if $part is a part of a value in the array. 
+    - If $full is an array, function will loop over $full and check if $part is a part of a value in the array. 
     - If $full is not an array and $part is a regular expression, function will check if $part and $full perform a regular expresssion match.
     - If $full is not an array and $part is not a regular expression, function will assume they are strings and check if $part is a substring of $full.
 # is::url
