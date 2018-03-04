@@ -10,6 +10,8 @@
 # Networking
 - [[curl]]
 - [[user]]
+# Operations
+- [[sql]]
 # Features
 - [[jump]]
 - [[js]]
