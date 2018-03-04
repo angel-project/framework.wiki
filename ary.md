@@ -1,3 +1,40 @@
+- #### Name:
+    - map - map through an array
+    - filter - filter through an array
+    - merge - merge two arrays
+    - size - get array size
+    - last - get the last element of an array
+    - flat - flatten a multidimensional array to singel-dimension
+
+- #### Synopsis:
+    - ary::map($array, function($key,$value));
+    - ary::filter($array, function($key,$value));
+    - ary::merge($array_1, $array_2);
+    - ary::size($array);
+    - ary::last($array);
+    - ary::flat($array);
+- #### Description:
+    - curl::post
+        - Define a post rule:
+
+        - ```PHP
+          curl::post('http://www.google.com',[
+              'data_a' => 'a',
+              'data_b' => 'b'
+          ]);
+          ```
+        - returns: string
+    - curl::get
+        - Define a get rule:
+
+        - ```PHP
+          curl::get('http://www.google.com');
+          ```
+        - returns: string
+
+
+
+
 ##  ary::map(array $array, $method)  Mapping keys to values by given method   
 Open file ary.php in folder ./ary <br/>   
 - #### Synopsis:  
