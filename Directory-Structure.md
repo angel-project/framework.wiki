@@ -1,6 +1,6 @@
 Workspaces
 -----------
-- **build** (folder): Routing workspace. **Angel** auto-runs every **.php** file in this folder. We suggest put **only** routers here.
+- **build** (folder): Routing workspace. **Angel** auto-runs every **.php** file in this folder. We suggest putting **only** routers here.
 
 - **view** (folder): View workspace. Use **view::** method to access raw .html/txt templates in this folder.
 
