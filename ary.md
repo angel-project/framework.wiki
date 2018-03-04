@@ -14,6 +14,22 @@
     - **ary**::last($array);
     - **ary**::flat($array);
 - #### Description:
+    - ary::map
+        - Map through an array:
+
+        - ```PHP
+           ary::map($input_array, function($key,$value){
+               return $value*3;
+           }); //returns an array with every item multiplied by 3
+          ```
+        - returns: string
+    - curl::get
+        - Define a get rule:
+
+        - ```PHP
+          curl::get('http://www.google.com');
+          ```
+        - returns: string
     - curl::post
         - Define a post rule:
 
@@ -24,14 +40,26 @@
           ]);
           ```
         - returns: string
-    - curl::get
-        - Define a get rule:
+    - curl::post
+        - Define a post rule:
 
         - ```PHP
-          curl::get('http://www.google.com');
+          curl::post('http://www.google.com',[
+              'data_a' => 'a',
+              'data_b' => 'b'
+          ]);
           ```
         - returns: string
+    - curl::post
+        - Define a post rule:
 
+        - ```PHP
+          curl::post('http://www.google.com',[
+              'data_a' => 'a',
+              'data_b' => 'b'
+          ]);
+          ```
+        - returns: string
 
 
 
