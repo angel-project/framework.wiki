@@ -97,7 +97,7 @@
     is::dir($dir)
 - #### Description:
     - ```php 
-      is::dir(string $dir)//true if any directory is contained in $dir
+      is::dir(string $dir)//true if directory exist
       ```
 # is::email
 - #### Name:
@@ -108,4 +108,15 @@
     - ```php
       is::email($email);
       //if true, return the email, otherwise return false
+      ```
+
+# is::multi_layer
+- #### Name:
+    multi_layer - check if an array is multidimensional
+- #### Synopsis:
+    is::multi_layer($array)
+- #### Description:
+    - ```php
+      is:: multi_layer([1,2,[3,4],5]);
+      //if true array contains arrays
       ```
