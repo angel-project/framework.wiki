@@ -11,7 +11,10 @@
 - [[curl]]
 - [[user]]
 # Operations
+- [[img]]
+- [[file]]
 - [[sql]]
 # Features
 - [[jump]]
 - [[js]]
+- [[view]]
