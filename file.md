@@ -32,9 +32,9 @@
 
     - ```PHP
       file::write([
-       $path_1 =>  $value_1,
-       $path_2 =>  $value_2
-       //your path-value pairs
+        $path_1 =>  $value_1,
+        $path_2 =>  $value_2
+        //your path-value pairs
       ]);
       ```
 # file::download
