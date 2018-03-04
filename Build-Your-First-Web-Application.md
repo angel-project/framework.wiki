@@ -13,4 +13,4 @@ So now, if you visit **yoursite.com/angel/fly**:
 ```
 angel fly!
 ```
-Nice!
+Nice! You created your first web application. 
