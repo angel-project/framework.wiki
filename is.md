@@ -12,7 +12,7 @@
 - #### Name: 
     empty - Check if anything is empty
 - #### Synopsis:  
-    is::empty(your_array_file_or_str) 
+    is::empty($input) 
 - ### Description:
     - accept an array or a string and return a boolean.  
     - If the user inputs an array, function will check if $_FILES is empty, if array as whole is empty, and if any array item is empty. If the user inputs a string, function will check if the string is an empty string.
