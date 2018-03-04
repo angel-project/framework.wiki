@@ -11,7 +11,8 @@
         - ```PHP
           curl::post('http://www.google.com',[
               'data_a' => 'a',
-              'data_b' => 'b'
+              'data_b' => 'b',
+              'data_c' => 'file@dir/to/file'  //upload a local file
           ]);
           ```
         - returns: string
