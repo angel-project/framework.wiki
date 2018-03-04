@@ -21,6 +21,7 @@
     - ```PHP
       file::read($path);
       ```
+    - returns string
 # file::write
 - #### Name:
     write - write a file
