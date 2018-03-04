@@ -61,13 +61,25 @@
       ```  
 ## str::unix_dir   
 - #### Name: 
-    unix_dir - Change a unix path to a windows path
+    unix_dir - Change a windows path to a unix path
 - #### Synopsis:
     str::unix_dir(your_path)
 - #### Description:
-    - Function accepts a unix path and returns an equavalent windows path
-    - Function seeks for specific characters in unix path and replace them with equavalent characters in windows path. Then returns the modified path 
+    - Function accepts a windows path and returns an equivalent unix path
+    - Function seeks for specific characters in windows path and replace them with equavalent characters in unix path. Then returns the modified path 
     - ```php  
       str::unix_dir('D:\angel_home'); 
       //return 'D:/angel_home'
       ```   
+## str::windows_dir
+- #### Name:
+    windows_dir - Change a unix path to a windows path
+- #### Synopsis:
+    str::windows_dir(your_path)
+- #### Description:
+    - Function accepts a unix path and returns an equivalent windows path
+    - Function seeks for specific characters in windows path and replace them with equavalent characters in unix path. Then returns the modified path
+    - ```php
+      str::windows_dir('D:/path');
+      //return 'C:\path'
+      ```
