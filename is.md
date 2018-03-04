@@ -1,27 +1,25 @@
-## is::mobile()   Check the user's agent is a computer or a mobile phone.  
-open file is.php in folder ./is  
+# is::mobile
+- #### Name:
+    mobile - check whether the user's agent is a computer or a mobile phone
 - #### Synopsis:  
     is::mobile()  
-```php  
-is::mobile()
-//true if user is using a phone
-```
-- **Description**: Function transform the user's agent string into lower letters then check if it contains 'mobile', 'android', or 'phone' to determine what agent the user is using.   
-
-***  
-
-## is::empty($in_p=null) Check if anything is empty  
-open is.php in folder ./is  
+- #### Description:
+    - Function transform the user's agent string into lower letters then check if it contains 'mobile', 'android', or 'phone' to determine what agent the user is using.   
+    - ```php
+      is::mobile()//true if user is using a phone
+      ```
+# is::empty
+- #### Name: 
+    empty - Check if anything is empty
 - #### Synopsis:  
     is::empty(your_array_file_or_str) 
-```php
-is::empty($array_file_or_str)
-//true if []/['','']/''/0 or $_FILES['a_file'] does not exists
-```
-
-- **Summary**: Function accepts an array or a string and returns a boolean.  
-- **Description**: If the user inputs an array, function will check if $_FILES is empty, if array as whole is empty, and if any array item is empty. If the user inputs a string, function will check if the string is an empty string.  
-- **Note**: Function returns false if $in_p is not an array or a string.   
+- ### Description:
+    - accept an array or a string and return a boolean.  
+    - If the user inputs an array, function will check if $_FILES is empty, if array as whole is empty, and if any array item is empty. If the user inputs a string, function will check if the string is an empty string.
+    - ```php
+      is::empty($array_file_or_str)//true if []/['','']/''/0 or $_FILES['a_file'] does not exists
+      ``` 
+    - return false if $in_p is not an array or a string.   
 
 ***
 ## is::ary($input)  Judge if the input is an array  
