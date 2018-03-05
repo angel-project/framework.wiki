@@ -1,6 +1,6 @@
 # sql::select
 - #### Name:
-    select - select a query
+    select - do a SELECT query
 - #### Synopsis:
     sql::select($table)
 - #### Description:
