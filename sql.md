@@ -4,12 +4,16 @@
 - #### Synopsis:
     sql::select($table)
 - #### Description:
-    - generates query 'SELECT * FROM table_name WHERE a=? AND b=? LIMIT 2,5 ORDER a_column BY desc' and fetch result
-    - limit can be an int
+    - The following code generates a query and executes.
     - ```PHP
-      sql::select('table_name')->where('a=? and b=?',[$a,$b])->limit([2,5])->order('a_column')->by('desc')->fetch();
+      sql::select('table_name')
+        ->where('a=? and b=?',[$a,$b])  //second parameter is optional
+        ->limit([2,5])
+        ->order('a_column')
+        ->by('desc')
+        ->fetch();  //if you only need the number of results, use count() instead
       ```
-    - return an array (single layer if limit is set to 1)
+    - returns: array (single layer if there is only one result)
 # sql::insert
 - #### Name:
     insert - insert a query
