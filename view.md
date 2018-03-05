@@ -65,9 +65,10 @@
       </html>
       ```
 
-# view::mobile
+# <mobile> and <desktop>
 - #### Name:
-    mobile - adjust the page by the device
+    - <mobile> - super element, only show its content when user is using a **mobile** device
+    - <desktop> - super element, only show its content when user is using a **desktop** computer
 - #### Synopsis:
     view::mobile($string)
 - #### Description:
