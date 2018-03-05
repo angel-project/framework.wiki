@@ -2,9 +2,9 @@
 - #### Name:
     render - render a view
 - #### Synopsis:
-    view::render(your_file, arguments_array)
+    view::render($your_template_file, $arguments_array)
 - #### Description:
-    - render a view with a set of arguments
+    - render a view with a template and a set of arguments
 
     - ```PHP
       view::render('your_view.html',[
@@ -12,8 +12,19 @@
       'b_argument' => 'value_2'
       ]);
       ```
-    - typically the file is html format, but other formats such as txt would be fine
-    - the directory of the file is build_path/view/
+    - typically the  file is in html format, but other formats such as txt works fine
+    - the directory of the file is under build_path/view/
+    - view::render() uses **mustache** to fill you template:
+    - ```HTML
+      <html>
+        <h1>{{a_argument}}</h1>
+        <h2>{{b_argument}}</h2>
+      </html>
+      ```
+
+
+
+
 # view::style
 - #### Name:
     style - specify the style of the page
