@@ -50,5 +50,5 @@
       //works the same as user::post()
  
       user::dir($back = 0);
-      //returns the directory of the location of your Angel project
+      //returns the directory of your Angel project
       ```
