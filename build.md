@@ -6,7 +6,7 @@
     - **build**::get($pattern, $method)
 - #### Description:
     - build::post
-        - Define a post rule:
+        - Define a post router:
 
         - ```PHP
           build::post('pattern/[a]/[b]',function($a,$b){
@@ -15,7 +15,7 @@
           ```
         - returns: null
     - build::get
-        - Define a get rule:
+        - Define a get router:
 
         - ```PHP
           build::get('pattern/[a]/[b]',function($a,$b){
