@@ -67,49 +67,34 @@
 
 # \<mobile\> and \<desktop\>
 - #### Name:
-    - \<mobile\> - super element, only show its content when user is using a **mobile** device
-    - \<desktop\> - super element, only show its content when user is using a **desktop** computer
-- #### Synopsis:
-    view::mobile($string)
+    - **\<mobile\>** - **super element**, only show its content when user is using a **mobile** device
+    - **\<desktop\>** - **super element**, only show its content when user is using a **desktop** computer
 - #### Description:
-    - change the string to adjust for the desktop and mobile platform
+    - make a simple multi-device webpage: 
 
-    - ```PHP
-      view::mobile($string);
-      ```
-    - returns the adjusted string
-# view::mustache
-- #### Name:
-    mustache - support for the mustache
-- #### Synopsis:
-    view::mustache($output_string, $input_array)
-- #### Description:
-    - mustache support
-
-    - ```PHP
-      view::mustache(string, [
-      //your input
-      ])
-      ```
-    - 
-# view::angel_if
-- #### Name:
-    angel_if - an enhanced boolean judge
-- #### Synopsis:
-    view::angel_if($string)
-- #### Description:
-
-    - ```PHP
-      view::angel_if($string);
+    - ```HTML
+      <mobile>
+        this message will appear when user is using a phone
+      </mobile>
+      <desktop>
+        this message will appear when user is using a computer
+      </desktop>
       ```
 # view::if
 - #### Name:
-    if - boolean judgement of the parameter
+    if - works with **super-element** \<angel if="{{arg}}"\>
 - #### Synopsis:
     view::if($bool)
 - #### Description:
 
     - ```PHP
-      view::if($input);
+      //in your build folder
+      view::render('your_view.html',[
+        'if_3_is_bigger_than_1' => angel::if(3>1)
+      ]);
       ```
-    - returns 'yes_if' if true, 'no_if' otherwise
+    - ```HTML
+      <angel if="{{if_3_is_bigger_than_1}}">
+        this message will appear when 3 is bigger than 1
+      </angel >
+      ```
