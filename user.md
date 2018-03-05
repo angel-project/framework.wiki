@@ -48,6 +48,8 @@
       user::file($input);
       //works the same as user::post()
  
-      user::dir($back = 0);
+      user::dir($back);
       //returns the directory of your Angel project
+      //$back is a negative int. To access the prior
+      //directory, set $back to -1
       ```
