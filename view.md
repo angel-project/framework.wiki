@@ -65,10 +65,10 @@
       </html>
       ```
 
-# <mobile> and <desktop>
+# \<mobile\> and \<desktop\>
 - #### Name:
-    - <mobile> - super element, only show its content when user is using a **mobile** device
-    - <desktop> - super element, only show its content when user is using a **desktop** computer
+    - \<mobile\> - super element, only show its content when user is using a **mobile** device
+    - \<desktop\> - super element, only show its content when user is using a **desktop** computer
 - #### Synopsis:
     view::mobile($string)
 - #### Description:
