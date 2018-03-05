@@ -7,6 +7,7 @@
     - render a view with a template and a set of arguments
 
     - ```PHP
+      //in your build folder
       view::render('your_view.html',[
         'a_argument' => 'value_1',
         'b_argument' => 'value_2'
@@ -16,32 +17,54 @@
     - the directory of the file is under **build_path/view**
     - view::render() uses **mustache** to fill you template, variables are wrapped with **{{this}}**:
     - ```HTML
+      <!--in your view folder-->
       <html>
         <h1>{{a_argument}}</h1>
         <h2>{{b_argument}}</h2>
       </html>
       ```
 
-# view::style
+# view::style/script
 - #### Name:
-    style - include CSS files in your templet
+    style - include CSS/js files in your templet
 - #### Synopsis:
     view::style($input_array)
+    view::script($input_array)
 - #### Description:
     - ```PHP
+      //in your build folder
       view::render('your_view.html',[
         'style' => view::style([
           user::dir().'/view/file/style/1.css',
           user::dir().'/view/file/style/2.css',
           user::dir().'/view/file/style/3.css'
         ]),
+        'script' => view::style([
+          user::dir().'/view/file/script/1.js',
+          user::dir().'/view/file/script/2.js',
+          user::dir().'/view/file/script/3.js'
+        ])
       ]);
       ```
     - ```HTML
+      <!--in your view folder-->
       <html>
         {{style}}
+        {{script}}
       </html>
       ```
+    - ```HTML
+      <!--output-->
+      <html>
+        <link rel="stylesheet" href="https://yoururl.com/view/file/style/1.css">
+        <link rel="stylesheet" href="https://yoururl.com/view/file/style/2.css">
+        <link rel="stylesheet" href="https://yoururl.com/view/file/style/3.css">
+        <script src="https://yoururl.com/view/file/script/1.js" type="text/javascript"></script>
+        <script src="https://yoururl.com/view/file/script/2.js" type="text/javascript"></script>
+        <script src="https://yoururl.com/view/file/script/3.js" type="text/javascript"></script>
+      </html>
+      ```
+
 # view::script
 - #### Name:
     script - specify the script of the page
