@@ -8,12 +8,12 @@
 
     - ```PHP
       view::render('your_view.html',[
-      'a_argument' => 'value_1',
-      'b_argument' => 'value_2'
+        'a_argument' => 'value_1',
+        'b_argument' => 'value_2'
       ]);
       ```
     - typically the  file is in html format, but other formats such as txt works fine
-    - the directory of the file is under build_path/view/
+    - the directory of the file is under **build_path/view**
     - view::render() uses **mustache** to fill you template, variables are wrapped with **{{this}}**:
     - ```HTML
       <html>
@@ -22,21 +22,25 @@
       </html>
       ```
 
-
-
-
 # view::style
 - #### Name:
-    style - specify the style of the page
+    style - include CSS files in your templet
 - #### Synopsis:
     view::style($input_array)
 - #### Description:
-    - set the page style, typically in css format
-
     - ```PHP
-      view::style([
-      //your style files
+      view::render('your_view.html',[
+        'style' => view::style([
+          user::dir().'/view/file/style/1.css',
+          user::dir().'/view/file/style/2.css',
+          user::dir().'/view/file/style/3.css'
+        ]),
       ]);
+      ```
+    - ```HTML
+      <html>
+        {{style}}
+      </html>
       ```
 # view::script
 - #### Name:
