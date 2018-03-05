@@ -28,21 +28,21 @@
 - #### Name:
     style - include CSS/js files in your templet
 - #### Synopsis:
-    view::style($input_array)
-    view::script($input_array)
+    - view::style($input_array)
+    - view::script($input_array)
 - #### Description:
     - ```PHP
       //in your build folder
       view::render('your_view.html',[
         'style' => view::style([
-          user::dir().'/view/file/style/1.css',
-          user::dir().'/view/file/style/2.css',
-          user::dir().'/view/file/style/3.css'
+          user::url().'/view/file/style/1.css',
+          user::url().'/view/file/style/2.css',
+          user::url().'/view/file/style/3.css'
         ]),
         'script' => view::style([
-          user::dir().'/view/file/script/1.js',
-          user::dir().'/view/file/script/2.js',
-          user::dir().'/view/file/script/3.js'
+          user::url().'/view/file/script/1.js',
+          user::url().'/view/file/script/2.js',
+          user::url().'/view/file/script/3.js'
         ])
       ]);
       ```
@@ -65,19 +65,6 @@
       </html>
       ```
 
-# view::script
-- #### Name:
-    script - specify the script of the page
-- #### Synopsis:
-    view::script($script_array)
-- #### Description:
-    - set the page script, typically in JavaScript format
-
-    - ```PHP
-      view::script([
-      //your script files
-      ]);
-      ```
 # view::mobile
 - #### Name:
     mobile - adjust the page by the device
