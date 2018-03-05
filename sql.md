@@ -47,7 +47,7 @@
         ->this('column_name_1 = "hi", column_name_2 = ?',[$value_2])
         ->execute();
       ```
-    - return NULL
+    - returns: NULL
 # sql::delete
 - #### Name:
     delete - delete data
@@ -57,4 +57,4 @@
     - ```PHP
       sql::delete('table_name')->where('a=? and b=?',[$a,$b])->limit(3)->execute();
       ```
-    - return NULL
+    - returns: NULL
