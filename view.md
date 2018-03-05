@@ -14,7 +14,7 @@
       ```
     - typically the  file is in html format, but other formats such as txt works fine
     - the directory of the file is under build_path/view/
-    - view::render() uses **mustache** to fill you template:
+    - view::render() uses **mustache** to fill you template, variables are wrapped with **{{this}}**:
     - ```HTML
       <html>
         <h1>{{a_argument}}</h1>
