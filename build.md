@@ -1,6 +1,6 @@
 - #### Name:
-    - post - call a http post rule
-    - get - call a http get rule
+    - post - set up a router that response to POST requests
+    - get - set up a router that response to GET requests
 - #### Synopsis:
     - build::post($pattern, $method)
     - build::get($pattern, $method)
