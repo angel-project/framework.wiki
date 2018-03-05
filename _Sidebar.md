@@ -9,6 +9,7 @@
 - [[str]]
 # Networking
 - [[curl]]
+- [[build]]
 - [[user]]
 # Operations
 - [[img]]
