@@ -19,8 +19,7 @@
     - **user**::file($input)
     - **user**::dir($back)
 - #### Description:
-    - add_errors is for builders, others for web developers
-    - ```PHP
+    ```PHP
       user::uri();
       //for http://yoururl.com/your/uri, returns: your/uri
  
