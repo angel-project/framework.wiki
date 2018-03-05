@@ -4,7 +4,7 @@
 - #### Synopsis:
     sql::select($table)
 - #### Description:
-    - The following code generates a query and executes.
+    - Except for select()/fetch()/count(), everything is optional.
     - ```PHP
       sql::select('table_name')
         ->where('a=? and b=?',[$a,$b])  //second parameter is optional
