@@ -22,20 +22,29 @@
     - add_errors is for builders, others for web developers
     - ```PHP
       user::uri();
+      //for http://yoururl.com/your/uri, returns: your/uri
  
       user::url();
+      //for http://yoururl.com/your/uri, returns: http://yoururl.com
  
       user::ip();
+      //return example: 192.168.2.2
  
       user::port();
+      //return example: 4880
  
       user::agent();
+      //return example: Mozilla/5.0 (iPhone; CPU iPhone OS 10_3_1 like Mac...
  
       user::post($input);
+      //
  
       user::get($input);
+      //return example: your/uri
  
       user::file($input);
+      //return example: your/uri
  
       user::dir($back = 0);
+      //return example: your/uri
       ```
