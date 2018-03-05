@@ -34,10 +34,12 @@
       //return example: 4880
  
       user::agent();
-      //return example: Mozilla/5.0 (iPhone; CPU iPhone OS 10_3_1 like Mac...
+      //return example: Mozilla/5.0 (iPhone; CPU iPhone OS...
  
       user::post($input);
-      //
+      //If $input='all', returns all POST data as array
+      //You also can input an array of names (returns array)
+      //or a string of name to get access of specific POST data
  
       user::get($input);
       //return example: your/uri
