@@ -81,3 +81,18 @@
     - ```PHP
       file::unzip($zip_path,$extract_to_path);
       ```
+
+# file::create
+- #### Name:
+    create - create an empty file
+- #### Synopsis:
+    file::create($dir_and_name);
+- #### Description:
+    - ```PHP
+      file::create([user::dir().'/file/txt/1.txt'
+                  ,user::dir().'/file/txt/2.txt']);
+      //create two empty files
+
+      file::create(user::dir().'/file/txt/1.txt');
+      //create an empty files
+      ```
