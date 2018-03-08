@@ -8,6 +8,7 @@
 
     - ```PHP
       file::upload($file['name'], $name);
+      //name can be a path of just a name (auto-store under file folder)
       ```
     - return true if success, false otherwise
 # file::read
@@ -20,6 +21,7 @@
 
     - ```PHP
       file::read($path);
+      //read multiple files by passing $path as an array of paths
       ```
     - returns string
 # file::write
@@ -47,6 +49,7 @@
 
     - ```PHP
       file::download($path, $name, 30);
+      //download a file from $path with the speed of 30 kb/s and rename it $name
       ```
 # file::delete
 - #### Name:
@@ -57,7 +60,8 @@
     - delete a file from the specified path
 
     - ```PHP
-      file::delete($local_path);
+      file::delete($path);
+      //delete multiple files by passing $path as an array of paths
       ```
 # file::zip
 - #### Name:
@@ -67,10 +71,12 @@
 - #### Description:
     - ```PHP
       file::zip($local_path,[
-          $path_of_file_1,
-          $path_of_file_2,
-          $path_of_file_3
+          $path_of_file_1 => 'rename1.txt',
+          $path_of_file_2 => 'rename2.txt',
+          $path_of_file_3 => 'rename3.txt'
       ]);
+      //$local_path is the path + zip_name
+      //example: /your/dir/1.zip
       ```
 # file::unzip
 - #### Name:
