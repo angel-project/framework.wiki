@@ -96,14 +96,3 @@
       file::create(user::dir().'/file/txt/1.txt');
       //create an empty files
       ```
-
-# file::pull
-- #### Name:
-    pull - download file to local machine via URL
-- #### Synopsis:
-    file::pull($$url,$name,$dir);
-- #### Description:
-    - ```PHP
-      file::pull('a_url.com/1.csv','2',user::dir().'/file');
-      //download a csv file, rename it 2.csv, store it in 'file' folder
-      ```
