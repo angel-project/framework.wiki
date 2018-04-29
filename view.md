@@ -1,3 +1,18 @@
+# view::global
+- #### Name:
+    global - set global variables
+- #### Synopsis:
+    view::global($arguments_array)
+- #### Description:
+    - set global variables that applies to every render
+
+    - ```PHP
+      view::global([
+        'name' => 'Eric',
+        'id'   => 123
+      ]);
+      ```
+
 # view::render
 - #### Name:
     render - render a view
