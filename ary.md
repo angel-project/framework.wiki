@@ -36,6 +36,7 @@
 
         - ```PHP
           ary::merge($array_1, $array_2);
+          ary::merge([$array_1, $array_2, $array_3, ...]);
           ```
         - returns: array
     - ary::size
