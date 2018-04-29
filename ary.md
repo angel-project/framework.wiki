@@ -32,7 +32,7 @@
           ```
         - returns: an array with only items larger than 3
     - ary::merge
-        - Merge two arrays:
+        - Merge two or more arrays:
 
         - ```PHP
           ary::merge($array_1, $array_2);
