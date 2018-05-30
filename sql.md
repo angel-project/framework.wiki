@@ -58,3 +58,14 @@
       sql::delete('table_name')->where('a=? and b=?',[$a,$b])->limit(3)->execute();
       ```
     - returns: NULL
+
+# sql::run
+- #### Name:
+    run - run a query string
+- #### Synopsis:
+    sql::run($query)
+- #### Description:
+    - ```PHP
+      sql::run('select from a');
+      ```
+    - returns: NULL
